@@ -1,7 +1,6 @@
 # Mobile apps
 
-Mobile apps I design, build and ship with React Native and Expo. The source code is private; this page shows
-what each app does.
+Mobile apps I design, build and ship with React Native and Expo.
 
 **Live:** [Nefora](#nefora) · [Vistalog](#vistalog) · [SubTally](#subtally) &nbsp;|&nbsp; **In development:** Aquafolio
 
